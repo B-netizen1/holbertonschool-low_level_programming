@@ -52,6 +52,18 @@ int main(void)
 
             printf("Result: %d\n", result);
         }
+        else if (choice == 3)
+        {
+            printf("A: ");
+            scanf("%d", &a);
+
+            printf("B: ");
+            scanf("%d", &b);
+
+            result = a * b;
+
+            printf("Result: %d\n", result);
+        }
     }
 
     return (0);
